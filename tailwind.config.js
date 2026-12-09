@@ -1,11 +1,5 @@
 module.exports = {
-  purge: {
-    mode: "all",
-    content: ["./**/*.html"],
-    options: {
-      whitelist: [],
-    },
-  },
+  content: ["./src/**/*.{html,md,njk,js}"],
   theme: {
     container: {
       center: true,
